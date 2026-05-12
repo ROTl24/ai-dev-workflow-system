@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest an adapter, workflow improvement, or documentation change
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should be added or changed?
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Value
+      description: Who benefits from this and how?
+    validations:
+      required: true
+
